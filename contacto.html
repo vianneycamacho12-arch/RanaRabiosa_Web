@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contacto - Rana Rabiosa Studio</title>
+    <style>
+        :root {
+            --verde-estudio: #a8d5a2;
+            --amarillo-suave: #fff9c4;
+            --rosa-texto: #f191a1;
+            --texto-oscuro: #333333;
+        }
+
+        
+        @font-face {
+            font-family: 'RanaFont';
+            src: url('Gluten-Extralight.woff') format('woff');
+        }
+
+        body {
+            font-family: 'Arial Rounded MT Bold', sans-serif;
+            background-color: #e1e1e1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        .contenedor-contacto {
+            background: var(--verde-estudio);
+            width: 90%;
+            max-width: 500px;
+            padding: 40px;
+            border-radius: 50px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            font-family: 'RanaFont', sans-serif;
+            color: white;
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+        }
+
+        .lista-redes {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .boton-red {
+            background: var(--amarillo-suave);
+            color: var(--texto-oscuro);
+            text-decoration: none;
+            padding: 20px;
+            border-radius: 25px;
+            font-weight: bold;
+            font-size: 1.2rem;
+            transition: transform 0.3s, background 0.3s;
+            display: block;
+        }
+
+        .boton-red:hover {
+            transform: scale(1.05);
+            background: white;
+            color: var(--rosa-texto);
+        }
+
+        .volver {
+            margin-top: 30px;
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+.volver:hover {
+    color: var(--amarillo-suave);
+}
+    </style>
+</head>
+<body>
+
+<div class="contenedor-contacto">
+    <h1>Contacto</h1>
+    
+    <div class="contenedor-redes">
+    <h1>Rana Rbiosa</h1>
+    
+    <div class="info-contacto">
+        <p><strong>Correo:</strong> vianneycamacho12@gmail.com</p>
+    </div>
+
+    <a href="RanaRabiosa.html" class="volver">← VOLVER AL INICIO</a>
+</div>
+
+</body>
+</html>
